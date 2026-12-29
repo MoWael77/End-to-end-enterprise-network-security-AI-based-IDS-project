@@ -1,0 +1,31 @@
+sklearn 1.8.0, pandas 2.3.3, seed 42
+features: ['severity', 'type_frequency', 'is_down', 'is_security', 'seconds_since_previous', 'events_last_60s', 'length']
+train sessions: ['normal1', 'normal2'] (53 rows)
+test sessions: ['normal3', 'roguepc1', 'rogueswitch1'] (47 rows)
+threshold (95th percentile of training scores): 0.6419
+
+=== model ===
+              precision    recall  f1-score   support
+
+      normal       0.84      1.00      0.91        32
+  suspicious       1.00      0.60      0.75        15
+
+    accuracy                           0.87        47
+   macro avg       0.92      0.80      0.83        47
+weighted avg       0.89      0.87      0.86        47
+Confusion matrix [[TN FP][FN TP]]:
+[[32  0]
+ [ 6  9]]
+
+=== baseline ===
+              precision    recall  f1-score   support
+
+      normal       0.82      1.00      0.90        32
+  suspicious       1.00      0.53      0.70        15
+
+    accuracy                           0.85        47
+   macro avg       0.91      0.77      0.80        47
+weighted avg       0.88      0.85      0.84        47
+Confusion matrix [[TN FP][FN TP]]:
+[[32  0]
+ [ 7  8]]

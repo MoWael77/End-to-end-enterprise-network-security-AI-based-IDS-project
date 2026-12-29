@@ -1,0 +1,23 @@
+record_key,detection_time,event_time,source_ip,message,score,threshold,model_flag,rule_flag,alert_level
+71e37e25406358b8c286#1,2026-12-18T04:21:17,08.30.2024 02:29:39.319 PM,192.168.10.2,"%PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 00E0.A3E1.1183 on port FastEthernet0/3.",0.6741,0.6419,1,1,HIGH
+5d8707554640ca1bca52#1,2026-12-18T04:21:17,08.30.2024 02:31:16.804 PM,192.168.10.1,"
+14:31:16: %OSPF-5-ADJCHG: Process 10, Nbr 209.165.201.1 on Serial0/1/0 from FULL to DOWN, Neighbor Down: Interface down or detached",0.7666,0.6419,1,0,LOW
+36392085c08ccf626a6e#1,2026-12-18T04:21:17,08.30.2024 02:31:29.339 PM,192.168.10.1,"
+14:31:29: %OSPF-5-ADJCHG: Process 10, Nbr 209.165.201.1 on Serial0/1/0 from LOADING to FULL, Loading Done",0.6592,0.6419,1,0,LOW
+9988418a750d65c74058#1,2026-12-18T04:21:17,08.30.2024 02:38:04.364 PM,192.168.10.2,"%PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 0002.16D0.7418 on port FastEthernet0/1.",0.7451,0.6419,1,1,HIGH
+e1a7aea6c3b50b513156#1,2026-12-18T04:21:17,08.30.2024 02:38:06.450 PM,192.168.10.2,"%PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 0002.16D0.7418 on port FastEthernet0/1.",0.669,0.6419,1,1,HIGH
+eea199cf48be9c1be778#1,2026-12-18T04:21:17,08.30.2024 02:38:12.464 PM,192.168.10.2,"%PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 0002.16D0.7418 on port FastEthernet0/1.",0.6768,0.6419,1,1,HIGH
+6bded127a8017109361d#1,2026-12-18T04:21:17,08.30.2024 02:38:18.484 PM,192.168.10.2,"%PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 0002.16D0.7418 on port FastEthernet0/1.",0.6795,0.6419,1,1,HIGH
+7de1208979167df7bcda#1,2026-12-18T04:21:17,08.30.2024 02:38:24.497 PM,192.168.10.2,"%PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 0002.16D0.7418 on port FastEthernet0/1.",0.6807,0.6419,1,1,HIGH
+020efd66b6b4ad3bb1cc#1,2026-12-18T04:21:17,08.30.2024 02:45:34.863 PM,192.168.20.2,%SYS-5-CONFIG_I: Configured from console by console,0.7053,0.6419,1,0,LOW
+c8b1cf17a172dcc39741#1,2026-12-18T04:21:17,08.30.2024 02:48:00.660 PM,192.168.20.2,"
+%CDP-4-NATIVE_VLAN_MISMATCH: Native VLAN mismatch discovered on FastEthernet0/4 (888), with Switch FastEthernet0/3 (1).",0.6949,0.6419,1,1,HIGH
+4e713f6860e7eba5a210#1,2026-12-18T04:21:17,08.30.2024 02:48:50.807 PM,192.168.20.2,"%PM-4-ERR_DISABLE: bpduguard error detected on 0/4, putting 0/4 in err-disable state
+",0.6223,0.6419,0,1,MEDIUM
+7c92efc0c9fcad5f757f#1,2026-12-18T04:21:17,08.30.2024 02:48:50.807 PM,192.168.20.2,"%SPANTREE-2-BLOCK_BPDUGUARD: Received BPDU on port FastEthernet0/4 with BPDU Guard enabled. Disabling port.
+",0.662,0.6419,1,1,HIGH
+d5ca803962ca0220afad#1,2026-12-18T04:21:17,08.30.2024 02:54:24.256 PM,192.168.20.2,%SYS-5-CONFIG_I: Configured from console by console,0.6705,0.6419,1,0,LOW
+d1f7325212a1ddd4b81a#1,2026-12-18T04:21:17,08.30.2024 03:06:13.624 PM,192.168.10.2,"%PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 00E0.A3E1.1183 on port FastEthernet0/3.",0.6741,0.6419,1,1,HIGH
+5a3d3d39ad019a467f3a#1,2026-12-18T04:21:17,08.30.2024 03:06:35.281 PM,192.168.10.2,"%PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 00E0.A3E1.1183 on port FastEthernet0/3.",0.681,0.6419,1,1,HIGH
+4e4dccb34eae58926293#1,2026-12-18T04:21:17,08.30.2024 03:07:14.368 PM,192.168.10.2,"%PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 00E0.A3E1.1183 on port FastEthernet0/3.",0.6946,0.6419,1,1,HIGH
+213b2ea12caa310342e9#1,2026-12-18T04:21:17,08.30.2024 03:07:17.213 PM,192.168.10.2,%SYS-5-CONFIG_I: Configured from console by console,0.6706,0.6419,1,0,LOW

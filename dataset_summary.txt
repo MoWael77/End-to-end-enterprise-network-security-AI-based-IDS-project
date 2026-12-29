@@ -1,0 +1,27 @@
+Raw records: 104
+Duplicate keys removed: 0
+Rows without message removed: 0
+Processed records: 104
+Invalid event timestamps (kept, flagged): 0
+
+Missing values:
+event_time    0
+source_ip     0
+severity      0
+message       0
+
+Labels:
+label
+normal        85
+suspicious    15
+uncertain      4
+
+Records per session:
+session       label     
+normal1       normal        23
+              uncertain      1
+normal2       normal        30
+              uncertain      3
+normal3       normal        32
+roguepc1      suspicious     5
+rogueswitch1  suspicious    10
